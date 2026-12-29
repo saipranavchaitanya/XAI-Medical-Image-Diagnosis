@@ -718,4 +718,4 @@ transparent.**
 
 **Explainable AI \| Deep Learning \| Medical Image Analysis**
 
-*Research prototype --- for academic and educational purposes.*
+
